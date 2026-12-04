@@ -1,4 +1,4 @@
-## Hi, I'm Tom 👋 a Product Marketing Manager
+## Hi, I'm Tom 👋 a Product Marketing Manager and passionate runner
 
 <!--
 **tommerkel/tommerkel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
